@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      .container {
+        position: relative;
+        margin: 250px auto;
+        width: 40%;
+        height: 300px;
+        border: dotted green 5px;
+      }
+      .cat {
+        position: absolute;
+        right: 5rem;
+        bottom: -6rem;
+        width: 8rem;
+      }
+      .dog {
+        position: absolute;
+        left: 5rem;
+        top: -8rem;
+      }
+      nav {
+        display: flex;
+        position: sticky;
+        gap: 0.5rem;
+        align-items: center;
+        background-color: grey;
+        padding-left: 1rem;
+      }
+      nav img {
+        width: 2rem;
+        height: 2rem;
+        border-radius: 50%;
+        border: 1px solid black;
+      }
+      nav p{
+        color: pink;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <img src="images/icon.png" alt="" />
+      <p>Home</p>
+      I
+      <p>Display</p>
+      I
+      <p>Float</p>
+    </nav>
+    <div class="container">
+      <img class="cat" src="images/spacecat.png" alt="" />
+      <img class="dog" src="images/spacedog.png" alt="" />
+    </div>
+  </body>
+</html>
